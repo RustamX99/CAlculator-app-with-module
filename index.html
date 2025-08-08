@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-violet-500 to-blue-500 h-screen flex justify-center pt-48">
+    
+
+    <div class="flex items-center flex-col gap-10 w-[550px]">
+        <h1 class="text-5xl font-semibold text-white">Mars IT Caculator</h1>
+        <input type="number" name="" class=" w-full bg-white text-black rounded-lg outline-none p-3" placeholder="Enter a value" id="inp1">
+        <input type="number" name="" class=" w-full bg-white text-black rounded-lg outline-none p-3" placeholder="Enter a value" id="inp2">
+        <div class="flex gap-3 flex-wrap justify-center">
+            <button id="qoshish" class="w-[170px] p-3 text-center text-white bg-green-600 rounded-lg">Qoshish</button>
+            <button id="ayirma" class="w-[170px] p-3 text-center text-white bg-green-600 rounded-lg">Ayirma</button>
+            <button id="kopaytma" class="w-[170px] p-3 text-center text-white bg-green-600 rounded-lg">Ko'paytma</button>
+            <button id="bolinma" class="w-[170px] p-3 text-center text-white bg-green-600 rounded-lg">Bo'linma</button>
+        </div>
+        <h2 id="result" class="text-2xl text-yellow-400 font-bold">Result: </h2>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
